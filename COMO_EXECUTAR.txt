@@ -1,0 +1,57 @@
+TRABALHO 2 - DCC059 - TEORIA DOS GRAFOS
+Arvore Geradora com Minimo de Vertices de Ramificacao
+
+1. REQUISITOS
+- Ambiente Linux
+- Compilador g++ com suporte a C++17
+- Make
+
+2. COMPILACAO
+
+Na raiz do projeto, execute:
+
+make
+
+3. EXECUCAO
+
+3.1. Testar leitura da instancia
+
+./grafos instancias/caminho.txt ler
+
+3.2. Algoritmo guloso
+
+./grafos <instancia> guloso [semente]
+
+Exemplo:
+./grafos instancias/caminho.txt guloso 42
+
+3.3. Algoritmo guloso randomizado
+
+./grafos <instancia> randomizado <alfa> <iteracoes> [semente]
+
+Exemplo:
+./grafos instancias/caminho.txt randomizado 0.3 30 42
+
+3.4. Algoritmo guloso randomizado reativo
+
+./grafos <instancia> reativo <alfas> <iteracoes> <bloco> [semente]
+
+Exemplo:
+./grafos instancias/caminho.txt reativo 0.2,0.3,0.4 300 30 42
+
+4. PARAMETROS
+
+- instancia: caminho do arquivo de entrada.
+- alfa: valor entre 0 e 1.
+- alfas: valores de alfa separados por virgula.
+- iteracoes: minimo de 30 para o randomizado e 300 para o reativo.
+- bloco: quantidade de iteracoes entre atualizacoes das
+  probabilidades do reativo, entre 30 e 50.
+- semente: valor inteiro nao negativo e opcional. Caso nao seja
+  informado, sera gerado com base na data e hora.
+
+5. LIMPEZA
+
+Para remover o executavel gerado, execute:
+
+make clean
