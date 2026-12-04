@@ -13,3 +13,9 @@ clean:
 	rm -f $(TARGET)
 
 .PHONY: all clean
+
+test:
+	$(CXX) $(CXXFLAGS) testes/teste_verificador.cpp src/verificador.cpp src/grafo.cpp src/leitor.cpp -o teste_verificador
+	./teste_verificador
+
+.PHONY: test
