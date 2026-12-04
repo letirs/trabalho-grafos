@@ -1,0 +1,9 @@
+# Instancias pequenas e seus otimos (calculados a mao e conferidos por forca bruta)
+# Formato de cada arquivo: "n m 0" na primeira linha e "u v 0" em cada aresta (vertices de 1 a n)
+# Otimo = minimo de vertices de ramificacao (grau > 2 na arvore)
+# instancia     n   m   arvores_geradoras   otimo
+p1_casa         5   6   11                  0
+p2_roda         6   10  121                 0
+p3_aranha       7   7   3                   1
+p4_petersen     10  15  2000                0
+p5_halteres     8   13  256                 0

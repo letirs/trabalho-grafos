@@ -18,21 +18,25 @@ make
 
 ./grafos instancias/caminho.txt ler
 
-3.2. Algoritmo guloso
+3.2. Testar verificador, execute:
+
+make test
+
+3.3. Algoritmo guloso
 
 ./grafos <instancia> guloso [semente]
 
 Exemplo:
 ./grafos instancias/caminho.txt guloso 42
 
-3.3. Algoritmo guloso randomizado
+3.4. Algoritmo guloso randomizado
 
 ./grafos <instancia> randomizado <alfa> <iteracoes> [semente]
 
 Exemplo:
 ./grafos instancias/caminho.txt randomizado 0.3 30 42
 
-3.4. Algoritmo guloso randomizado reativo
+3.5. Algoritmo guloso randomizado reativo
 
 ./grafos <instancia> reativo <alfas> <iteracoes> <bloco> [semente]
 
