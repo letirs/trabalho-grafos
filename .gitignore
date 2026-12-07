@@ -9,3 +9,6 @@ __MACOSX/
 /instancias/MBV_Instances/
 /teste_verificador
 /teste_verificador.exe
+resultados/
+/instancias_grandes
+resultados.csv
