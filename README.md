@@ -1,4 +1,4 @@
-# tTRABALHO 2 - DCC059 - TEORIA DOS GRAFOS
+# TRABALHO 2 - DCC059 - TEORIA DOS GRAFOS
 Arvore Geradora com Minimo de Vertices de Ramificacao
 
 ## 1. REQUISITOS
