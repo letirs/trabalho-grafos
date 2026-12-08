@@ -96,7 +96,7 @@ Para rodar apenas algumas instancias, informe os caminhos:
 ./rodar_experimentos.sh instancias_grandes/mbv_200.txt
 ```
 
-O script compila o projeto, executa o teste do verificador e roda, para cada instancia: o guloso, o randomizado com 3 valores de alfa e o reativo, todos com 10 sementes. Os logs de cada execucao ficam em `resultados/logs/` e o resumo em `resultados/experimentos.csv`.
+O script compila o projeto, executa o teste do verificador e roda, para cada instancia: o guloso, o randomizado com 3 valores de alfa e o reativo, todos com 10 sementes. Os logs de cada execucao ficam em `resultados/logs/` e o resumo em `resultados.csv`.
 
 Os parametros (alfas, numero de iteracoes, bloco e sementes) estao no inicio do arquivo `rodar_experimentos.sh`.
 
