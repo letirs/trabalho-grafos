@@ -1,7 +1,4 @@
-# trabalho-grafos
-Trabalho com objetivo de desenvolver heuristicamente um problema classico de grafos
-
-TRABALHO 2 - DCC059 - TEORIA DOS GRAFOS
+# tTRABALHO 2 - DCC059 - TEORIA DOS GRAFOS
 Arvore Geradora com Minimo de Vertices de Ramificacao
 
 ## 1. REQUISITOS
