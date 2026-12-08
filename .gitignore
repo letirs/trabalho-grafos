@@ -10,5 +10,5 @@ __MACOSX/
 /teste_verificador
 /teste_verificador.exe
 resultados/
-/instancias_grandes
+/instancias_grandes/*.txt
 resultados.csv
